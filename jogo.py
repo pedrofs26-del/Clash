@@ -1,7 +1,7 @@
 from personagem import Mago, Guerreiro, Curandeiro
 from guilda import Guilda, Inimigo
 
-# Criando a guilda
+# Criando a guilda ffff
 guilda = Guilda("Lobos de Prata", 3)
 
 mago = Mago("Kael", 100, 20)
