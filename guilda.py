@@ -1,4 +1,4 @@
-from personagem import Personagem
+from personagem import Personagem #Julia Gonçalves Ribeiro
 
 
 class Guilda:

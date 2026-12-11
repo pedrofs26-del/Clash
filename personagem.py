@@ -1,4 +1,4 @@
-
+#Ana Maciel
 class Personagem:
 
     def __init__(self, nome, vida, forca):

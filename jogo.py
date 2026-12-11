@@ -1,4 +1,4 @@
-from personagem import Mago, Guerreiro, Curandeiro
+from personagem import Mago, Guerreiro, Curandeiro#Pedro Lucas Fernandes
 from guilda import Guilda, Inimigo
 
 # Criando a guilda ffff
