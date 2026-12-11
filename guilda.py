@@ -1,4 +1,4 @@
-from personagens import Personagem
+from personagem import Personagem
 
 
 class Guilda:
